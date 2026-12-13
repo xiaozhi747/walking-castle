@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#183a46"><title>远山城堡 · 风起草坡</title>
+<style>/*STYLE*/</style></head>
+<body>
+<main id="world" aria-label="可旋转、缩放的城堡三维场景"></main>
+<div id="shade"></div>
+<header>
+ <div id="logo">
+  <div class="brand">远山城堡</div>
+  <div class="english"><i></i>WALKING CASTLE<i></i></div>
+ </div>
+ <div class="tools">
+  <div id="cycle" class="glass" aria-label="切换时光">
+   <button data-time="0" aria-label="晴昼" aria-pressed="true"><i data-icon="sun"></i><span>晴昼</span></button>
+   <button data-time="1" aria-label="黄昏" aria-pressed="false"><i data-icon="sunset"></i><span>黄昏</span></button>
+   <button data-time="2" aria-label="星夜" aria-pressed="false"><i data-icon="moon"></i><span>星夜</span></button>
+  </div>
+  <button id="spin" class="circle glass" aria-label="自动环绕" aria-pressed="false" title="自动环绕 · R"><i data-icon="orbit"></i></button>
+  <button id="sound" class="circle glass" aria-label="播放环境音" aria-pressed="false" title="播放环境音 · M"><i data-icon="mute"></i></button>
+  <button id="full" class="circle glass" aria-label="全屏" title="全屏 · F"><i data-icon="full"></i></button>
+ </div>
+</header>
+<button id="drive" class="glass"><i data-icon="wheel"></i><span>驾驶城堡</span><kbd>W</kbd></button>
+<section id="helm" aria-label="移动控制">
+ <div id="pad" class="glass">
+  <button data-hold="w" title="前进 W" aria-label="前进">↑<kbd>W</kbd></button>
+  <button data-hold="a" title="左转 A" aria-label="向左">←<kbd>A</kbd></button>
+  <button data-hold="s" title="后退 S" aria-label="后退">↓<kbd>S</kbd></button>
+  <button data-hold="d" title="右转 D" aria-label="向右">→<kbd>D</kbd></button>
+ </div>
+ <div id="gauge" class="glass">
+   <div id="tally"><span id="mode">草地漫步</span><span id="meters"></span></div>
+   <div id="tip">按住方向键或使用 WASD 驾驶</div>
+ </div>
+ <div id="altitude">
+   <div id="rise" class="glass"><button data-hold="e" aria-label="上升">上升<kbd>E</kbd></button><button data-hold="q" aria-label="下降">下降<kbd>Q</kbd></button></div>
+   <button id="take" class="glass">起飞</button>
+ </div>
+</section>
+<button id="return" class="glass" title="返回起点"><i data-icon="focus"></i>回到草坡</button>
+<aside id="look" class="glass" aria-label="镜头">
+ <button id="plus" aria-label="拉近" title="拉近"><i data-icon="plus"></i></button>
+ <button id="home" aria-label="还原当前视角" title="还原当前视角 · 空格"><i data-icon="focus"></i></button>
+ <button id="minus" aria-label="拉远" title="拉远"><i data-icon="minus"></i></button>
+</aside>
+<footer>
+ <div id="words" aria-live="polite">
+  <div class="chapter"><h1 id="viewTitle">风起草坡</h1><span class="smallmark"></span><span id="number">01 / 07</span></div>
+  <p id="desc">循着野花间的小径，走近山谷里的移动城堡。</p>
+ </div>
+ <div id="bar">
+  <nav id="views" class="glass" aria-label="细节视角"></nav>
+  <button id="door" class="glass"></button>
+ </div>
+</footer>
+<div class="hint"><span class="wide">拖动环绕　·　滚轮缩放　·　双击聚焦</span><span class="small">拖动环绕　·　双指缩放　·　双击聚焦</span></div>
+<button id="clean" title="隐藏界面 · H" aria-label="隐藏界面" class="glass circle"><i data-icon="eye"></i></button>
+<div id="fade"></div>
+<div id="focusmark"></div>
+<div id="loading">
+ <div class="compass"><div>✦</div></div>
+ <h2>远山城堡</h2>
+ <small id="status">正在唤醒山谷里的城堡</small>
+</div>
+<script>/*LIBRARY*/</script>
+<script>/*MEDIAPOOL*/</script>
+<script>/*MEADOW*/</script>
+<script>/*DECOR*/</script>
+<script>/*FIRE*/</script>
+<script>/*TRAVEL*/</script>
+<script>/*HILLS*/</script>
+<script>/*CABIN*/</script>
+<script>/*CITY*/</script>
+<script>/*WORLD*/</script>
+<script>/*APP*/</script>
+</body></html>

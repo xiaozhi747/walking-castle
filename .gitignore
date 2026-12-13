@@ -1,0 +1,8 @@
+index.html
+__pycache__/
+.pytest_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+prepare_local.py
+*.log
